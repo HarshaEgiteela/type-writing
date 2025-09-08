@@ -2,11 +2,6 @@
 
 A simple **typing animation** website that displays multiple sentences in a loop, one after another, at the same position. Built using **HTML**, **CSS**, and **JavaScript**.
 
-## Demo
-
-> You can see the live demo via GitHub Pages (if enabled):  
-> `https://yourusername.github.io/TypingWebsite/`
-
 ## Features
 
 - Typing effect for multiple sentences
@@ -29,5 +24,5 @@ A simple **typing animation** website that displays multiple sentences in a loop
 
 ```bash
 # Optional: Clone using Git
-git clone https://github.com/yourusername/TypingWebsite.git
-cd TypingWebsite
+git clonehttps://github.com/HarshaEgiteela/type-writing.git
+cd type-writing
