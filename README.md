@@ -26,4 +26,3 @@ A simple **typing animation** website that displays multiple sentences in a loop
 # Optional: Clone using Git
 git clonehttps://github.com/HarshaEgiteela/type-writing.git
 cd type-writing
-asdbajsfa
